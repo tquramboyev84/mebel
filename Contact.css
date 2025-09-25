@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cantener{
+    width: 50%;
+    margin: auto;
+}
+.all{
+    display: flex;
+    justify-content: space-evenly;
+}
+.inkons{
+    padding-top:5px;
+    padding-bottom: 10px;
+    line-height: 30px;
+}
+.info{
+    width: 50%;
+}
+.from{
+    width: 50%;
+}
+.form input{
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.botton{
+    text-decoration: none;
+    padding: 10px 50px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    background-color: #B88E2F;
+
+}

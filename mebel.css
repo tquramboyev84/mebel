@@ -1,0 +1,207 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.contenr{
+    width: 85%;
+    margin: 0 auto;
+}
+/* ----------------------------------------------navbar */
+
+/* ------------------------------------------------ */
+.content{
+    background-image: url(imagesssssssssssssss/Rectangle\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding-top: 80px;
+    height: 40vh;
+}
+.content_in>h1{
+    font-weight: 500;
+    font-size: 60px;
+}
+.home_comparison{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+.home_comparison>a{
+    color: black;
+    padding: 1px 3px;
+    font-size: 17px;
+    font-weight: 600;
+}
+.home_comparison>img{
+    padding-right: 10px;
+}
+.home_comparison>p{
+    padding-top: 2px;
+    font-size: 17px;
+}
+/* ---------------------------------------------------------------------- */
+.body3dan1{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 0px 60px 0px;  
+}
+.b_1>h1{
+    font-weight: 500;
+    padding-top: 25px;
+}
+.b_1>p{
+    padding-top: 25px;
+    font-size: 20px;
+    color: #727272;
+    border-bottom: 2px solid #727272;
+    width: max-content;
+}
+.b_2>h1{
+    font-weight: 500;
+    padding: 10px 0px;
+}
+.b_2>h2{
+    font-weight: 500;
+    padding-bottom: 15px;
+}
+.bottom{
+    display: flex;
+}
+.bottom>h2{
+    font-weight: 500;
+}
+.bottom>img{
+    margin: 3px 10px;
+    height: 20px;
+}
+.bottom>p{
+    color: #727272;
+    border-left: 1px solid #727272;
+    padding: 5px 0px 0px 10px;
+}
+.b_3>label{
+    display: block;
+    font-size: 25px;
+    font-weight: 600;
+    padding: 50px 0px 15px 0px;
+}
+.b_3>select{
+    color: white;
+    font-size: 20px;
+    background-color: #B88E2F;
+    border-style: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+}
+/* --------------------------------------------------------------------- */
+.hr{
+    border: 1px solid #E8E8E8;
+    width: 100%;
+}
+/* ---------------------------------------------------------------------- */
+.body3dan2{
+    display: flex;
+}
+.left{
+    border-right: 1px solid #E8E8E8;
+    padding-right: 50px;
+}
+.General>h1{
+    font-weight: 500;
+    padding: 50px 0px 25px 0px;
+}
+.General>p{
+    padding-bottom: 30px;
+}
+/* - */
+.Product>h1{
+    font-weight: 500;
+    padding: 50px 0px 25px 0px;
+}
+.Product>p{
+    padding-bottom: 30px;
+}
+/* - */
+.Dimensions>h1{
+    font-weight: 500;
+    padding: 50px 0px 25px 0px;
+}
+.Dimensions>p{
+    padding-bottom: 30px;
+}
+/* - */
+.Warranty>h1{
+    font-weight: 500;
+    padding: 50px 0px 25px 0px;
+}
+.Warranty>p{
+    padding-bottom: 125px;
+}
+/* -------------------- */
+.center{
+    border-right: 1px solid #E8E8E8;
+    padding: 0px 50px;
+}
+.General_2{
+    padding: 110px 0px;
+}
+.General_2>p{
+    padding-bottom: 30px;
+}
+/* - */
+.Product_2>p{
+    padding-bottom: 30px;
+}
+/* - */
+.Dimensions_2{
+    padding: 115px 0px;
+}
+.Dimensions_2>p{
+    padding-bottom: 30px;
+}
+/* - */
+.Warranty_2>a{
+    color: white;
+    background-color: #B88E2F;
+    padding: 15px 30px;
+}
+/* --- */
+.right{
+    border-right: 1px solid #E8E8E8;
+    padding: 0px 50px;
+}
+/* --------------------------------------------------------------- */
+.body3dan3{
+    background-color: #FAF3EA;
+    height: 160px;
+    margin-top: 100px;
+}
+.body3dan3_in{
+    display: flex;
+    justify-content: space-between;
+}
+.all{
+    display: flex;
+    padding-top: 55px;
+}
+.left_2>img{
+    padding-right: 10px;
+}
+.right_2{
+    padding-top: 5px;
+}
+.right_2>h2{
+    padding-bottom: 4px;
+}
+.right_2>p{
+    color: #898989;
+    font-weight: bold;
+}

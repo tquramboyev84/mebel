@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cantener{
+    width: 80%;
+    margin: auto;
+}
+.cantener h2{
+    font-weight: 100;
+    font-family: sans-serif;
+}
+.all{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+.form{
+    width: 50%;
+}
+.info{
+    margin-left: 100px;
+    width: 50%;
+}
+.n1{
+    display: flex;
+    font-size: 20px;
+    line-height: 40px;
+}
+.n2{
+    margin-left:100px ;
+}
+.q1 input{
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.input input{
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    width: 70%;
+    margin-bottom: 20px;
+}
+.botton{
+    text-decoration: none;
+    padding: 10px 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    color: black;
+}
